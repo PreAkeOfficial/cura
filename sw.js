@@ -2,7 +2,7 @@
 // Strategia "prima la rete, poi la cache": gli aggiornamenti arrivano
 // subito quando c'è connessione, e senza connessione si usa la copia salvata.
 
-const CACHE = 'cura-v2';
+const CACHE = 'cura-v3';
 const ASSETS = [
   './',
   './index.html',
